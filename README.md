@@ -6,7 +6,7 @@
 <h1 align="center">👋 Olá, eu sou Antony Gabriel!</h1>
 
 <h3 align="center">
-  💻 Developer in Training | 🎸 Guitar Player | 🤘 Rock & Metal Enthusiast
+  💻 Developer in Training
 </h3>
 
 <p align="center">
