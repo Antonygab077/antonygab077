@@ -64,13 +64,6 @@ Além da tecnologia, sou apaixonado por música, especialmente rock e metal. Tam
 - Desenvolver projetos cada vez mais completos.
 - Aprimorar meus conhecimentos em desenvolvimento de software.
 
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=merko&hide_border=true&include_all_commits=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=merko&hide_border=true" />
-</p>
-
 ---
 
 <a name="-english"></a>
