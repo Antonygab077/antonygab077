@@ -1,111 +1,115 @@
-# 👋 Olá! Eu sou Antony Gabriel
+<!-- BANNER -->
+<div align="center">
+  <img src="./banner.png" width="100%" alt="Antony Gabriel - Developer in Training"/>
+</div>
 
-### 💻 Desenvolvedor em formação | Aprendendo, criando e evoluindo.
+<h1 align="center">👋 Olá, eu sou Antony Gabriel!</h1>
 
-Sou estudante do curso Técnico em Desenvolvimento de Sistemas no **SENAC São Leopoldo**, apaixonado por tecnologia e desenvolvimento de software.
+<h3 align="center">
+  💻 Developer in Training | 🎸 Guitar Player | 🤘 Rock & Metal Enthusiast
+</h3>
 
-Estou constantemente aprendendo novas tecnologias, desenvolvendo minhas habilidades e buscando transformar ideias em soluções através da programação.
+<p align="center">
+  <a href="#-português">Português</a> •
+  <a href="#-english">English</a>
+</p>
 
 ---
+
+<a name="-português"></a>
+
+## 🇧🇷 Português
 
 ### 🚀 Sobre mim
 
-- 🎓 Técnico em Desenvolvimento de Sistemas — SENAC São Leopoldo.
-- 💻 Interesse em desenvolvimento de software.
-- 🌱 Sempre buscando aprender novas tecnologias.
-- 🧠 Estudando lógica de programação, estruturas de dados e orientação a objetos.
-- 🔍 Gosto de resolver problemas e desenvolver soluções na prática.
+Sou estudante do curso Técnico em Desenvolvimento de Sistemas no **SENAC São Leopoldo**, interessado em tecnologia, desenvolvimento de software e criação de soluções.
 
-### 🧰 Tecnologias e ferramentas
+Estou sempre buscando aprender novas tecnologias, aprimorar minhas habilidades e explorar diferentes áreas da programação.
+
+Além da tecnologia, sou apaixonado por música, especialmente rock e metal. Também sou guitarrista e acredito que criatividade e dedicação fazem parte tanto da música quanto da programação. 🎸
+
+### 🧠 Tecnologias e ferramentas
 
 **Linguagens de programação**
-- JavaScript
-- TypeScript
-- Java
+
+<p>
+  <img src="https://skillicons.dev/icons?i=javascript,typescript,java" />
+</p>
 
 **Desenvolvimento e interfaces**
-- Java Swing
-- HTML5
-- CSS3
+
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css" />
+</p>
 
 **Banco de dados**
-- PostgreSQL
-- MySQL
-- Bancos de dados relacionais
 
-**Ferramentas e IDEs**
-- Git
-- GitHub
-- Visual Studio Code
-- NetBeans
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql" />
+</p>
 
----
+**Ferramentas e ambientes de desenvolvimento**
 
-### 📈 Minha jornada
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea" />
+</p>
 
-Estou construindo minha trajetória na área de tecnologia, buscando evoluir tanto na parte técnica quanto na capacidade de desenvolver soluções bem estruturadas.
+- Java Swing
+- Apache NetBeans
 
-Acredito que cada linha de código é uma oportunidade de aprender algo novo.
+### 🎯 Objetivos
 
-**One line at a time. One project at a time.**
+- Continuar evoluindo como desenvolvedor.
+- Explorar novas linguagens e tecnologias.
+- Desenvolver projetos cada vez mais completos.
+- Aprimorar meus conhecimentos em desenvolvimento de software.
 
----
+### 📊 GitHub Stats
 
-⭐ Obrigado por visitar meu perfil!
-
----
-
-# 👋 Hello! I'm Antony Gabriel
-
-### 💻 Developer in training | Learning, creating and evolving.
-
-I'm a Systems Development student at **SENAC São Leopoldo**, passionate about technology and software development.
-
-I'm constantly learning new technologies, improving my skills and looking for ways to turn ideas into solutions through programming.
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=merko&hide_border=true&include_all_commits=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=merko&hide_border=true" />
+</p>
 
 ---
+
+<a name="-english"></a>
+
+## 🇺🇸 English
 
 ### 🚀 About me
 
-- 🎓 Systems Development student at SENAC São Leopoldo.
-- 💻 Interested in software development.
-- 🌱 Always looking to learn new technologies.
-- 🧠 Studying programming logic, data structures and object-oriented programming.
-- 🔍 I enjoy solving problems and developing practical solutions.
+I'm a Systems Development student at **SENAC São Leopoldo**, interested in technology, software development and building creative solutions.
 
-### 🧰 Technologies and tools
+I'm always looking to learn new technologies, improve my skills and explore different areas of programming.
 
-**Programming languages**
-- JavaScript
-- TypeScript
-- Java
+Besides technology, I'm passionate about music, especially rock and metal. I'm also a guitar player, and I believe creativity and dedication are essential in both music and programming. 🎸
 
-**Development and interfaces**
-- Java Swing
-- HTML5
-- CSS3
+### 🧠 Technologies and tools
 
-**Databases**
-- PostgreSQL
-- MySQL
+I'm constantly exploring new technologies and expanding my knowledge in software development.
+
+My current areas of interest include:
+
+- Programming languages
 - Relational databases
+- Software development
+- Object-oriented programming
+- Development tools and environments
 
-**Tools and IDEs**
-- Git
-- GitHub
-- Visual Studio Code
-- NetBeans
+### 🎯 Goals
 
----
-
-### 📈 My journey
-
-I'm building my career in technology, constantly improving my technical skills and my ability to develop well-structured solutions.
-
-I believe every line of code is an opportunity to learn something new.
-
-**One line at a time. One project at a time.**
+- Keep growing as a developer.
+- Explore new languages and technologies.
+- Build increasingly complete projects.
+- Improve my software development skills.
 
 ---
 
-⭐ Thanks for visiting my profile!
+<div align="center">
+
+### 🤘 LEARN • CODE • ROCK
+
+**"One line at a time. One project at a time."**
+
+</div>
