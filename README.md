@@ -1,9 +1,4 @@
-<!-- BANNER -->
-<div align="center">
-  <img src="./banner.png" width="100%" alt="Antony Gabriel - Developer in Training"/>
-</div>
-
-<h1 align="center">👋 Olá, eu sou Antony Gabriel!</h1>
+<h1 align="center">👋 Eai, eu sou Antony Gabriel!</h1>
 
 <h3 align="center">
   💻 Developer in Training
